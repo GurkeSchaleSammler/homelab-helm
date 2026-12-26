@@ -7,10 +7,6 @@ metadata:
 spec:
   ipAddressPools:
     - public-ingress
-  {{- with .Values.public.nodeSelectors }}
-  nodeSelectors:
-    {{- toYaml . | nindent 4 }}
-  {{- end }}
 {{- end }}
 
 {{- if or .Values.internal.address .Values.internal.ipv6Address }}

@@ -1,7 +1,6 @@
 public:
   address: ""
   ipv6Address: ""
-  nodeSelectors: []
 
 internal:
   address: ""
